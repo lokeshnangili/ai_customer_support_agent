@@ -1,0 +1,9 @@
+Return policy: Products can be returned within 7 days of delivery. Items must be unused and in the original packaging.
+
+Refund policy: Refunds are processed within 5 to 7 working days after we receive the returned item. Money goes back to the original payment method.
+
+Shipping policy: Orders are shipped within 2 working days. Delivery usually takes 3 to 5 working days.
+
+Cancellation policy: Orders can be cancelled only while the status is Processing. Shipped orders cannot be cancelled.
+
+Damaged items: If a product arrives damaged, report it within 48 hours of delivery with a photo to get a free replacement.
