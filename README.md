@@ -32,3 +32,4 @@ Streamlit -> FastAPI -> LangGraph agent -> SQLite (orders)
 
 ## Limitations
 This is a learning demo with sample data. It has no login, everyone shares one conversation, and chat memory is lost on restart.
+**Live demo:** https://aicustomersupportagent-n2m2udz5a72ejbsaefyrtv.streamlit.app
